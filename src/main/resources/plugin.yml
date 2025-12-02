@@ -1,0 +1,16 @@
+name: VanishPNX
+api: 2.0.0
+version: 1.0.0
+author: xRookieFight
+main: com.xrookiefight.VanishPNX
+
+permissions:
+  vanish.use:
+    description: "Permission to use the vanish command"
+    default: op
+  vanish.use.other:
+    description: "Permission to vanish other player"
+    default: op
+  vanish.see:
+    description: "Permission to see vanished players"
+    default: op

@@ -1,0 +1,31 @@
+# VanishPNX configuration file
+
+# The message that will be sent to online players when you turn on vanish mode
+enable-leave: false
+leave-message: "§e%name left the game"
+
+# The message that will be sent to online players when you turn off vanish
+enable-join: false
+join-message: "§e%name joined the game"
+
+# choose the message that will be sent when a player executes /vanish
+vanish-message: "§aYou are now vanished."
+unvanish-message: "§cYou are no longer vanished!"
+
+# Choose the message that will be sent to player with the permission vanish.see when a player executes /vanish
+vanish: "§7§o[%name: Vanished]"
+unvanish: "§7§o[%name: Unvanished]"
+
+# Choose the message that will be sent to the player who vanished another player
+vanish-other: "§aVanished %name"
+unvanish-other: "§cUnvanished %name"
+
+# Choose the message that will be sent to the player when another player vanishes him
+vanished-other: "§aYou are now vanished."
+unvanished-other: "§cYou are no longer vanished!"
+
+# Choose the hud message that will be shown when you are vanished
+hud-message: "§aYou are currently vanished"
+
+# Adds night vision effect to vanished player
+night-vision: true
