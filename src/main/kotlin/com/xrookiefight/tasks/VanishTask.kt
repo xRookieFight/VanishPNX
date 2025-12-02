@@ -20,7 +20,7 @@ class VanishTask : Task() {
         filter.forEach {
             if (VanishPNX.instance.config.getBoolean("night-vision")){
                 val effect = Effect.get(EffectType.NIGHT_VISION)
-                effect.duration = 15
+                effect.duration = 20 * 15
                 effect.amplifier = 255
                 it.addEffect(effect)
             }

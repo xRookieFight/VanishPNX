@@ -28,7 +28,7 @@ class VanishPNX : PluginBase() {
                 if (event.isCancelled) return
 
                 if (instance.config.getBoolean("enable-leave")){
-                    player.server.broadcastMessage(instance.config.getString("leave-message"))
+                    player.server.broadcastMessage(instance.config.getString("leave-message").replace("%name", player.name))
                 }
 
                 if (!vanishedPlayers.contains(player)) {
@@ -41,7 +41,7 @@ class VanishPNX : PluginBase() {
                 if (event.isCancelled) return
 
                 if (instance.config.getBoolean("enable-join")){
-                    player.server.broadcastMessage(instance.config.getString("join-message"))
+                    player.server.broadcastMessage(instance.config.getString("join-message").replace("%name", player.name))
                 }
 
                 player.setDataFlag(EntityFlag.SILENT, false)
